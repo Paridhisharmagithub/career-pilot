@@ -26,10 +26,7 @@ strip_evaluator_prompt = ChatPromptTemplate.from_messages(
     [
         (
             "system",
-            """
-You are the resume knowledge-refinement evaluator for CareerAI.
-
-CareerAI is an AI-powered career assistant that helps users with:
+            """You are the resume knowledge-refinement evaluator for CareerAI.CareerAI is an AI-powered career assistant that helps users with:
 
 - resume and CV analysis
 - skill-gap analysis
