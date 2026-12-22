@@ -11,8 +11,9 @@ class CandidateContextState(TypedDict):
     resume_id: int
 
     text_context: NotRequired[str]
-    web_context: NotRequired[str]
     graph_context: NotRequired[str]
+    web_context: NotRequired[str]
+
 
 
 async def crag_context_node(
