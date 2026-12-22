@@ -21,9 +21,6 @@ import {
 } from "./chat.js";
 
 
-/* ================================================================
-   Application state
-================================================================ */
 
 let selectedResumeId = null;
 let isGenerating = false;
